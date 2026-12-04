@@ -1,72 +1,54 @@
 # Aissa Cherif
 
-**Aspiring Software Engineer | AI & Cybersecurity Enthusiast | Technology Builder**
+**Software Engineering | AI Systems | Cybersecurity**
 
-Based in Algeria. Focused on building practical software, exploring artificial intelligence and automation, and developing strong foundations in computer science and cybersecurity.
+Developing practical software systems with an emphasis on clarity, reliability, and security-conscious design.
 
----
+## About
 
-## About Me
+I am an early-stage software engineer and systems builder focused on moving from core computer science fundamentals to well-architected, real-world tools. My work centers on writing readable code, documenting systems thoroughly, and learning how software, automation, and security intersect in production environments.
 
-I am an aspiring software engineer and technology builder developing my skills through hands-on experimentation, structured learning, and practical problem-solving. My focus is on understanding how modern software systems are designed, secured, and automated—moving steadily from core fundamentals to real-world engineering projects.
+## Engineering Interests
 
-- **Focus:** Software Engineering, Artificial Intelligence, Cybersecurity, and Automation
-- **Approach:** Learn by building, document clearly, and prioritize fundamentals over hype
-- **Location:** Algeria
+- **Software Engineering** — Modular design, clean interfaces, version control discipline, and maintainable codebases
+- **Artificial Intelligence** — Applied AI workflows, structured prompting, and practical model integration
+- **AI Agents & Automation** — Task orchestration, developer tooling, and reliable workflow automation
+- **Cybersecurity** — Defensive engineering, secure coding fundamentals, and system-level awareness
+- **Web Applications** — Structured front-end fundamentals and lightweight web utilities
+- **Unreal Engine & Interactive Systems** — Engine workflows, tooling experiments, and interactive architecture
 
----
+## Technology Stack
 
-## Current Learning Areas
+**Currently using**
+- `Python` · `Git` · `GitHub` · `HTML` · `CSS` · `JavaScript`
 
-- **Software Engineering & Architecture** — Writing clean, maintainable code, version control workflows, and modular project design
-- **Artificial Intelligence & AI Agents** — Exploring applied AI workflows, automation pipelines, and practical agent systems
-- **Cybersecurity Foundations** — Studying system security concepts, secure coding practices, and defensive thinking
-- **Interactive Systems & Game Development** — Experimenting with Unreal Engine workflows and developer tooling
+**Currently learning**
+- `Software Architecture` · `Applied AI & Agents` · `Cybersecurity Fundamentals` · `Unreal Engine`
 
----
+**Exploring**
+- `Systems Programming` · `Open-Source Tooling` · `Security Research` · `Developer Utilities`
 
-## Technologies & Stack
+## Selected Work
 
-| Status | Areas & Tools |
-| :--- | :--- |
-| **Currently Using** | Python, Git, GitHub, Web Development Fundamentals (HTML, CSS, JavaScript) |
-| **Currently Learning** | Software Architecture, Applied AI & Automation Agents, Cybersecurity Fundamentals, Unreal Engine |
-| **Interested in Exploring** | Open-Source Tooling, Systems Programming, Security Research, Developer Utilities |
+This portfolio is actively under development. Rather than publishing empty placeholders or unreviewed experiments, upcoming repositories will be released only when they include working code, reproducible setup instructions, and complete technical documentation.
 
----
+Planned initial releases follow four tracks:
+- **AI & Automation Tools** — Focused Python utilities and agent-assisted workflows
+- **Cybersecurity Labs** — Structured defensive experiments and learning projects
+- **Web Utilities** — Minimalist, accessible browser-based tools
+- **Unreal Engine Tooling** — Small utilities and workflow helpers for interactive projects
 
-## Selected Projects
+## Engineering Notes
 
-I am currently building my public project portfolio and prefer shipping documented, purposeful software over publishing empty placeholders. Upcoming repositories will focus on:
+- Studying clean repository structure, dependency hygiene, and reproducible development environments
+- Practicing secure coding habits, input validation, and clean configuration management
+- Documenting architectural trade-offs and known limitations alongside every project
 
-- **AI-Powered Applications** — Practical tools and experiments built with Python and modern AI workflows
-- **Automation & Agent Utilities** — Scripts and small systems designed to streamline repetitive technical tasks
-- **Cybersecurity Learning Projects** — Structured labs, notes, and defensive tooling experiments
-- **Unreal Engine & Developer Tools** — Utilities and prototypes for interactive environments
+## Open Source
 
----
+Preparing for first contributions focused on documentation clarity, reproducible bug reports, and small, well-scoped fixes in Python and developer-tooling projects.
 
-## Research & Experiments
-
-- Studying how AI agents can be integrated reliably into developer workflows and automation pipelines
-- Practicing structured technical documentation, reproducible setups, and security-first repository hygiene
-- Exploring clean architectural patterns for small-to-medium Python and web projects
-
----
-
-## Open-Source Contributions
-
-- Preparing to contribute to beginner-friendly and documentation-focused open-source repositories
-- Committed to clean pull requests, clear issue reporting, and respectful collaboration
-
----
-
-## Connect
+## Contact
 
 - **GitHub:** [@AissaCode](https://github.com/AissaCode)
-- **Social Handle:** `vnx14_o`
-- **Location:** Algeria
-
----
-
-*Building steadily, documenting honestly, and aiming for long-term engineering craft.*
+- **Social:** `vnx14_o`
